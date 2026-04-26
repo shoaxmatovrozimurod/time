@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Bayon&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bayon&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap');
+*{
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    list-style: none;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+   
+}
+.header{
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 111;
+    background-color: rgb(206, 217, 217);
+    box-shadow: 1px 1px 8px;
+}
+.header-container{
+    display: flex;
+    justify-content: space-between;
+}
+.header-box{
+    display: flex;
+}
+.header-list{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.header-link{
+    color: #19191B;
+    font-family: "DM Sans";
+font-weight: 700;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: -0.47px;
+}
+.header-link:hover{
+    color: rgb(64, 64, 214);
+}
+.header-btn{
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(191, 190, 197);
+}
+.header-btn:hover{
+     background-color: blue;
+     color: white   ;   
+}
+/* -------------------------hero------------ */
+.hero{
+    padding: 140px;
+}
+.hero-container{
+    display: flex;
+    gap: 344px;
+    align-items: center;
+}
+.hero-wrapper{
+    align-items: center;
+    gap: 300px;
+}
+.hero-title{
+    text-align: left;
+    color: #19191B;
+    font-family: "DM Sans";
+    font-weight: 800;
+    font-size: 60px;
+    letter-spacing: -1px;
+}
+.hero-wrapper{
+    text-align: left;
+}
+.hero-text{
+    color: black;
+    text-align: left;
+    opacity: 0.7;
+    margin-top: 30px;
+    font-family: "Mulish";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -0.63px;
+}
+.hero-btn-img{
+    padding: 10px;
+    border-radius: 50%;
+    background-color: rgb(231, 235, 235);
+    margin-left: 10px;
+}
+.hero-text:hover{
+    color: #19191B;
+    opacity: 1;
+}
+.hero-btn{
+    padding: 18px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(236, 236, 236);
+    color: #19191B;
+    margin-top: 30px;
+    font-family: "DM Sans";
+font-weight: 700;
+font-size: 17px;
+line-height: 100%;
+letter-spacing: -0.53px;
+text-align: center;
+}
+.hero-btn:hover{
+    color: aliceblue;
+    background-color: blue;
+}
+/* ------------------section----------- */
+.section{
+    margin-bottom: 150px;
+}
+.section-container{
+    align-items: center;
+}
+.section-list{
+    display: flex;
+    justify-content: space-between;
+}
+.section-item{
+    display: flex;
+    gap: 12px;
+    }
+.section-img{
+padding: 15px 15px;
+background-color: #19191B;
+opacity: 0.7;
+
+}
+.section-img-circle{
+    padding: 15px 15px;
+    background-color: #19191B;
+    border-radius: 50%;
+    opacity: 0.7;
+}
+.section-item-img{
+    padding: 9px 9px;
+}
+/* ---------------------product---------- */
+.product-container{
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+}
+.product-box{
+    display: flex;
+}
+.product-wrapper{
+    text-align: left
+}
+.product-title{
+    color: #19191B;
+    text-align: left;
+    margin-bottom: 30px;
+    font-family: "DM Sans";
+font-weight: 700;
+font-size: 50px;
+line-height: 57px;
+letter-spacing: -1.56px;
+}
+.product-text{
+    color: #19191B;
+    opacity: 0.65;
+    text-align: left;
+    margin-bottom: 40px;
+    font-family: "Mulish";
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: -0.63px;
+}
+.product-text:hover{
+    color: rgb(128, 116, 169);
+    opacity: 1;
+}
+.product-btn{
+    padding: 14px 25px;
+    border: none;
+    border-radius: 9px;
+    background-color: rgb(197, 198, 201);
+    color: #1b1919;
+}
+.product-btn:hover{
+    background-color: blue;
+    color: white;
+}
+/* -------------------about------------ */
+.about{
+    margin-top: 80px;
+    margin-bottom: 100px;
+}
+.about-box{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 230px;
+}
+.about-box-main{
+    text-align: left;
+}
+.about-title{
+    text-align: left;
+    color: #19191B;
+    margin-bottom: 30px;
+    font-family: "DM Sans";
+font-weight: 700;
+font-size: 50px;
+line-height: 57px;
+letter-spacing: -1.56px;
+}
+.about-text{
+    text-align: left;
+    color: #19191B;
+    margin-bottom: 55px;
+    opacity: 0.6;
+    font-family: "Mulish";
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: -0.63px;
+}
+.about-text:hover{
+    color: rgb(108, 99, 169);
+    opacity: 1;
+}
+.about-link{
+    color: blue;
+    background-color: rgb(245, 246, 250);
+    padding: 13px 20px;
+    border-radius: 8px;
+}
+.about-link:hover{
+    background-color: #1010f5;
+    color: aliceblue;
+}
+
+
+
+.about-wrapper{
+    margin-top: 100px;
+}
+.about-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+}
+.about-item-title{
+    color: #19191B;
+    font-family: "DM Sans";
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+letter-spacing: -0.75px;
+text-align: center;
+}
+.about-item-text{
+    color: #19191B;
+    opacity: 0.7;
+    font-family: "Mulish";
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: -0.5px;
+text-align: center;
+}
+.about-item-text:hover{
+    color: #8686ae;
+    opacity: 1;
+}
+/* --------------------footer----------- */
+.footer{
+    margin-bottom: 300px;
+}
+.footer-box{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 430px;
+    align-items: center;
+}
+.footer-title{
+    color: #19191B;
+    font-family:" DM Sans";
+font-weight: 700;
+font-size: 60px;
+line-height: 70px;
+letter-spacing: -1.88px;
+}
+.footer-box-btn{
+    padding: 14px 33px;
+    border: none;
+    border-radius: 10px;
+    color: #2c2ce7;
+    background-color: rgb(250, 249, 248);
+    font-family: "DM Sans";
+font-weight: 700;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: -0.5px;
+text-align: center;
+opacity: 0.7;
+
+}
+.footer-box-btn:hover{
+    background-color: #1010f5;
+    color: white;
+    opacity: 1;
+}
+.footer-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-item{
+    background-color: rgb(251, 250, 249);
+    padding: 16px 40px;
+    border-radius: 10px;
+}
+.footer-item:hover{
+    background-color: rgb(181, 135, 128);
+    padding: 20px 40px;
+    border-radius: 15px;
+    color: white;
+}
+.footer-wrapper-title{
+    color: black;
+    opacity: 0.7;
+    font-family:" DM Sans";
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: -0.56px;
+text-align: center;
+}
+.footer-wrapper-title2{
+    color: #19191B;
+    font-family: "DM Sans";
+font-size: 45px;
+line-height: 26px;
+letter-spacing: -1.03px;
+text-align: center;
+}
+.footer-wrapper-text{
+    color: black;
+    font-family: "Mulish";
+font-weight: 400;
+font-size: 17px;
+line-height: 50px;
+letter-spacing: -0.53px;
+text-align: center;
+}
+.footer-wrapper-btn{
+    padding: 18px 78px;
+    border: none;
+    opacity: 0.7;
+    border-radius: 8px;
+    background-color: rgb(233, 237, 240);
+    color: #1010f5;
+    font-family:" DM Sans";
+font-weight: 700;
+font-size: 17px;
+line-height: 100%;
+letter-spacing: -0.53px;
+text-align: center;
+}
+.footer-wrapper-btn:hover{
+    background-color: #4444b6;
+    color: white;
+    opacity: 1;
+}
